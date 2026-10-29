@@ -789,6 +789,10 @@ h1, h2, h3, h4 {
 .award-item .icon { color: var(--gold); flex-shrink: 0; }
 .award-item .award-name { font-weight: 600; font-size: 0.8rem; }
 .award-item .award-desc { color: var(--text-faint); font-size: 0.72rem; }
+.award-item .award-desc a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.award-item .award-desc a:hover { color: var(--text); }
+.award-certs { margin-top: 14px; color: var(--text-faint); font-size: 0.78rem; }
+#fifadex { scroll-margin-top: 90px; }
 
 .edu-item { padding: 20px 0; border-bottom: 1px solid var(--border); }
 .edu-item:last-child { border-bottom: none; }

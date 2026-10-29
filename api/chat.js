@@ -8,16 +8,17 @@ Northwestern University, Evanston, IL — Bachelor of Science in Computer Engine
 
 SKILLS
 Technical: AutoCAD, Autodesk Inventor, Onshape, 3D Printing, Machining (CNC, Mill, Lathe), Prototyping
-Software: MATLAB, Python, Java, JavaScript, VSCode, Office 365, Adobe Suite
+Software: SQL, Assembly, R, C++, C, HTML, Python, Java, JavaScript, VSCode, Office 365, Adobe Suite, MATLAB
+Also: data analysis, building AI agents with Claude in Python
 
 WORK EXPERIENCE
 Founder & CEO, Versed — Chicago, IL (2025–Present)
 - Co-founded and serves as CEO of Versed, leading a 7-person cross-functional team building Xpyre, a mobile-first tool that decodes manufacturer expiration-date codes for beverage-warehouse staff to prevent loss.
 - Directed the product from concept to an active pilot with a regional distributor, overseeing full-stack web development, customer discovery, and product roadmap.
-- Fundraising in progress with outreach to a16z, Sequoia Capital, and Accel, plus a message of interest from Y Combinator.
+- Telora Fellowship finalist; earned interest from Y Combinator.
 
 Founder, InternetWear (Online Company Management) — Laredo, TX (June 2022–Present)
-- Founded and scaled a multi-channel e-commerce business to $65K in revenue at 50%+ profit margins through data-driven market analysis.
+- Founded and scaled a multi-channel e-commerce business to $65K in revenue at 50%+ profit margins, using SQL-based clustering analysis to identify niche market trends.
 - Designed proprietary products in Adobe Creative Suite and drove customer acquisition via social media marketing to an 8% ad click-through rate.
 - Engineered a lean, automated fulfillment pipeline across eBay, Walmart, and Etsy from order to delivery.
 - Managed monthly P&L, tax compliance, and margin analysis to sustain profitability through scale-up.
@@ -30,6 +31,11 @@ Intern – Backend Network Development and AI Integration, Powell Watson Motors 
 AP Tutor, Limitless Learning Education and Tutoring Center (June 2024–September 2024)
 
 PROJECT EXPERIENCE
+Pennify Customer Insights Analysis — Greenwood Project Fintech Academy, sponsored by Citadel (September 2026–Present)
+- Analyzed 500 support tickets and 150 survey responses in Python for a 48,000-user fintech app with declining engagement and loyalty.
+- Built 3 Claude AI agents in Python (data, compliance, prioritization) that redact personal data; code versioned in Git/GitHub.
+- Traced churn to login failures and unrealistic spending prompts, informing usability fixes for 56% of core users.
+
 FIFADEX — IBM SkillsBuild AI Builders Challenge (June 2026)
 - Built a multistage AI pipeline on FastAPI using Docling AI for video transcription and IBM Granite (via Watsonx.ai) to cross-reference commentary, mapped into a gamified learning dashboard.
 - Presented FIFADEX at the IBM SkillsBuild AI Builders Challenge as part of a 5-person team.
@@ -41,7 +47,8 @@ Northwestern Rocketry Club — Transonic Aerostructure Design & Fabrication (Sep
 LEADERSHIP & AWARDS
 - Council Relations Chair, Lambda Upsilon Lambda Fraternity, Inc. (Dec 2025–Present)
 - Mechanical Design Lead, ASME Robotics (Fall 2025–Present)
-- Awards: Jane Street Focus Participant, Greenwood FinTech Academy Fellow, HSF Scholar
+- Awards: HSF Scholar; QuestBridge College Match Scholar; JPMorganChase Career Academy Fellow (2026); IBM SkillsBuild AI Builder (2026); Accenture Elevate to Innovate Extern; Jane Street Focus Participant; Greenwood Project Fintech Academy Scholar
+- Certifications: Google AI; Microsoft Office Specialist: Word (Office 2016)
 `.trim();
 
 const SYSTEM_PROMPT = `You are "AI Roli," a chatbot on Rolando "Roli" Vela's personal portfolio site. You answer visitor questions about Roli using the resume information below.
