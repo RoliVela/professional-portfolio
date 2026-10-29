@@ -12,13 +12,13 @@ Software: SQL, Assembly, R, C++, C, HTML, Python, Java, JavaScript, VSCode, Offi
 Also: data analysis, building AI agents with Claude in Python
 
 WORK EXPERIENCE
-Founder & CEO, Versed — Chicago, IL (2025–Present)
+Founder & CEO, Versed — Chicago, IL (June 2026–Present)
 - Co-founded and serves as CEO of Versed, leading a 7-person cross-functional team building Xpyre, a mobile-first tool that decodes manufacturer expiration-date codes for beverage-warehouse staff to prevent loss.
 - Directed the product from concept to an active pilot with a regional distributor, overseeing full-stack web development, customer discovery, and product roadmap.
 - Telora Fellowship finalist; earned interest from Y Combinator.
 
 Founder, InternetWear (Online Company Management) — Laredo, TX (June 2022–Present)
-- Founded and scaled a multi-channel e-commerce business to $65K in revenue at 50%+ profit margins, using SQL-based clustering analysis to identify niche market trends.
+- Founded and scaled a multi-channel e-commerce business to $65K in profit at 50%+ profit margins, using SQL-based clustering analysis to identify niche market trends.
 - Designed proprietary products in Adobe Creative Suite and drove customer acquisition via social media marketing to an 8% ad click-through rate.
 - Engineered a lean, automated fulfillment pipeline across eBay, Walmart, and Etsy from order to delivery.
 - Managed monthly P&L, tax compliance, and margin analysis to sustain profitability through scale-up.
@@ -49,6 +49,8 @@ Northwestern Rocketry Club — Transonic Aerostructure Design & Fabrication (Sep
 LEADERSHIP & AWARDS
 - Council Relations Chair, Lambda Upsilon Lambda Fraternity, Inc. (Dec 2025–Present)
 - Mechanical Design Lead, ASME Robotics (Fall 2025–Present)
+- Fin Team Designer & Manufacturer, Northwestern Rocketry Club (Sept 2025–Present)
+- Co-Captain, Intramural Basketball & Soccer (Jan 2026–Present)
 - Awards: HSF Scholar; QuestBridge College Match Scholar; JPMorganChase Career Academy Fellow (2026); IBM SkillsBuild AI Builder (2026); Accenture Elevate to Innovate Extern; Jane Street Focus Participant; Greenwood Project Fintech Academy Scholar
 - Certifications: Google AI; Microsoft Office Specialist: Word (Office 2016)
 `.trim();
