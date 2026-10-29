@@ -25,8 +25,10 @@ Founder, InternetWear (Online Company Management) — Laredo, TX (June 2022–Pr
 
 Intern – Backend Network Development and AI Integration, Powell Watson Motors Inc. — Laredo, TX (June 2026–September 2026)
 - Maintained enterprise LAN infrastructure and network endpoints across dealership locations.
-- Deployed an AI chatbot that streamlined the vehicle-selection pipeline, boosting customer completion rates by 30%.
-- Designed and deployed NFC-enabled WiFi and review-prompt signage across 3 locations, driving ~100 daily scans and a 4.5-star Google rating.
+- Deployed an AI chatbot powered by Gemma 4 via Ollama that streamlined the vehicle-selection pipeline, boosting customer completion rates by 30%.
+- Designed and deployed NFC-enabled WiFi and review-prompt signage, paired with a custom HTML-based website, across 3 locations, driving ~100 daily scans and a 4.5-star Google rating.
+
+General & Engineering Tour Guide, Northwestern University Office of Admissions — Evanston, IL (May 2026–Present)
 
 AP Tutor, Limitless Learning Education and Tutoring Center (June 2024–September 2024)
 
