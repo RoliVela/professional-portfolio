@@ -59,7 +59,7 @@ LEADERSHIP & AWARDS
 - Mechanical Design Lead, ASME Robotics (Fall 2025–Present)
 - Fin Team Designer & Manufacturer, Northwestern Rocketry Club (Sept 2025–Present)
 - Co-Captain, Intramural Basketball & Soccer, team "G Babies" (Jan 2026–Present)
-- Awards: HSF Scholar; QuestBridge College Match Scholar; JPMorganChase Career Academy Fellow (2026); IBM SkillsBuild AI Builder (2026); Accenture Elevate to Innovate Extern; NCA investment banking trek (completed); Jane Street Focus Participant; Greenwood Project Fintech Academy Scholar (10-month program; completed the Greenwood AI Learning Labs in October 2026)
+- Awards: HSF Scholar; QuestBridge College Match Scholar; JPMorganChase Career Academy Fellow (2026); IBM SkillsBuild AI Builder (2026); Accenture Elevate to Innovate Extern; NCA investment banking trek (completed); Jane Street Focus Participant; Greenwood Project Fintech Academy Scholar (10-month program)
 - Certifications: Google AI; Microsoft Office Specialist: Word (Office 2016)
 `.trim();
 
