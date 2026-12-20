@@ -1,6 +1,7 @@
 const RESUME_CONTEXT = `
 Rolando "Roli" Vela — Chicago, IL | (956) 435-5103 | github.com/RoliVela | rod4nny@gmail.com | linkedin.com/in/rolivela
 Software Engineer | AI and Machine Learning
+AVAILABILITY: Summer 2027 is committed to the Caterpillar internship; Roli is available for roles starting Summer 2028.
 
 EDUCATION
 Northwestern University, Evanston, IL — Master of Science in Computer Science (Anticipated June 2029)
