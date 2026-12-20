@@ -4,7 +4,7 @@ Software Engineer | AI and Machine Learning
 
 EDUCATION
 Northwestern University, Evanston, IL — Master of Science in Computer Science (Anticipated June 2029)
-Northwestern University, Evanston, IL — Bachelor of Science in Computer Engineering & AI (Anticipated June 2029)
+Northwestern University, Evanston, IL — Bachelor of Science in Computer Science (Anticipated June 2029); McCormick School of Engineering
 
 SKILLS
 Technical: AutoCAD, Autodesk Inventor, Onshape, 3D Printing, Machining (CNC, Mill, Lathe), Prototyping
@@ -15,20 +15,26 @@ WORK EXPERIENCE
 Founder & CEO, Versed — Chicago, IL (June 2026–Present)
 - Co-founded and serves as CEO of Versed, leading a 7-person cross-functional team building Xpyre, a mobile-first tool that decodes manufacturer expiration-date codes for beverage-warehouse staff to prevent loss.
 - Directed the product from concept to an active pilot with a regional distributor, overseeing full-stack web development, customer discovery, and product roadmap.
+- Versed is an AI B2B SaaS company; Roli leads it with co-founders David, Victor, and Summon Gebrelibanos (CTO).
 - Telora Fellowship finalist; earned interest from Y Combinator.
 
+Software Engineer Intern (incoming), Caterpillar Inc. — Chicago, IL (June 2027–September 2027)
+- Server-side performance optimization.
+- Integrating AI features into Caterpillar's client-facing e-commerce platform through back-end APIs.
+
 Founder, InternetWear (Online Company Management) — Laredo, TX (June 2022–Present)
-- Founded and scaled a multi-channel e-commerce business to $65K in profit at 50%+ profit margins, using SQL-based clustering analysis to identify niche market trends.
+- Founded and scaled a multi-channel e-commerce business to about $70K in profit at 50%+ profit margins, using SQL-based clustering analysis to identify niche market trends.
 - Designed proprietary products in Adobe Creative Suite and drove customer acquisition via social media marketing to an 8% ad click-through rate.
 - Engineered a lean, automated fulfillment pipeline across eBay, Walmart, and Etsy from order to delivery.
 - Managed monthly P&L, tax compliance, and margin analysis to sustain profitability through scale-up.
 
-Intern – Backend Network Development and AI Integration, Powell Watson Motors Inc. — Laredo, TX (June 2026–September 2026)
+Intern – Backend Network Development and AI Integration, Powell Watson Motors Inc. — Laredo, TX (June 2026–September 4, 2026)
 - Maintained enterprise LAN infrastructure and network endpoints across dealership locations.
 - Deployed an AI chatbot powered by Gemma 4 via Ollama that streamlined the vehicle-selection pipeline, boosting customer completion rates by 30%.
-- Designed and deployed NFC-enabled WiFi and review-prompt signage, paired with a custom HTML-based website, across 3 locations, driving ~100 daily scans and a 4.5-star Google rating.
+- Designed and deployed NFC-enabled WiFi and review-prompt signage, paired with a custom HTML-based website, across 3 locations, with about 50 uses per day, correlated with a 4.5-star Google location rating.
 
 General & Engineering Tour Guide, Northwestern University Office of Admissions — Evanston, IL (May 2026–Present)
+- Hosts "Cat Chats," 45-minute one-on-one calls with prospective students, from high school sophomores to seniors.
 
 AP Tutor, Limitless Learning Education and Tutoring Center (June 2024–September 2024)
 
@@ -47,11 +53,12 @@ Northwestern Rocketry Club — Transonic Aerostructure Design & Fabrication (Sep
 - Manufactured precision aluminum and carbon-fiber components via Onshape CAM/CNC to meet load specs.
 
 LEADERSHIP & AWARDS
-- Council Relations Chair, Lambda Upsilon Lambda Fraternity, Inc. (Dec 2025–Present)
+- Academic Dean, Lambda Upsilon Lambda Fraternity, Inc. (Dec 2025–Present)
+- FRT Treasurer, Society of Hispanic Professional Engineers (Sept 2025–Present)
 - Mechanical Design Lead, ASME Robotics (Fall 2025–Present)
 - Fin Team Designer & Manufacturer, Northwestern Rocketry Club (Sept 2025–Present)
-- Co-Captain, Intramural Basketball & Soccer (Jan 2026–Present)
-- Awards: HSF Scholar; QuestBridge College Match Scholar; JPMorganChase Career Academy Fellow (2026); IBM SkillsBuild AI Builder (2026); Accenture Elevate to Innovate Extern; Jane Street Focus Participant; Greenwood Project Fintech Academy Scholar
+- Co-Captain, Intramural Basketball & Soccer, team "G Babies" (Jan 2026–Present)
+- Awards: HSF Scholar; QuestBridge College Match Scholar; JPMorganChase Career Academy Fellow (2026); IBM SkillsBuild AI Builder (2026); Accenture Elevate to Innovate Extern; NCA investment banking trek (completed); Jane Street Focus Participant; Greenwood Project Fintech Academy Scholar (10-month program; completed the Greenwood AI Learning Labs in October 2026)
 - Certifications: Google AI; Microsoft Office Specialist: Word (Office 2016)
 `.trim();
 
